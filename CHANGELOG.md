@@ -1,3 +1,10 @@
+# [1.21.0](https://github.com/Steven-Qiang/ts-ip2region2/compare/v1.20.0...v1.21.0) (2026-12-18)
+
+
+### Features
+
+* update ip2region database files ([86c3074](https://github.com/Steven-Qiang/ts-ip2region2/commit/86c3074ef46c1434e41b8615e2d64fbd8ce1f7eb))
+
 # [1.20.0](https://github.com/Steven-Qiang/ts-ip2region2/compare/v1.19.0...v1.20.0) (2026-11-24)
 
 
